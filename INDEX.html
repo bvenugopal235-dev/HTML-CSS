@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced 3D Interactive Card Showcase - Demonstrating Deep HTML & CSS Concepts">
+    <title>3D Interactive Card Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Semantic Header with Navigation -->
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="site-title">Design Showcase</h1>
+                <p class="site-subtitle">Exploring Advanced CSS & HTML Concepts</p>
+            </div>
+            <nav class="main-navigation" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#cards" class="nav-link">Gallery</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main role="main">
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h2 id="hero-title" class="hero-title">
+                    <span class="hero-text">Interactive</span>
+                    <span class="hero-text">3D Cards</span>
+                    <span class="hero-text">Experience</span>
+                </h2>
+                <p class="hero-description">
+                    Hover over cards to reveal 3D transformations with dynamic shadows and lighting effects
+                </p>
+            </div>
+            <div class="hero-background">
+                <div class="gradient-blob blob-1"></div>
+                <div class="gradient-blob blob-2"></div>
+                <div class="gradient-blob blob-3"></div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="cards" class="gallery-section" aria-labelledby="gallery-title">
+            <h2 id="gallery-title" class="section-title">
+                <span class="title-text">Featured Cards</span>
+                <span class="title-underline"></span>
+            </h2>
+
+            <!-- 3D Card Grid -->
+            <div class="cards-container">
+                <!-- Card 1: Design -->
+                <article 
+                    class="card" 
+                    data-card-id="01"
+                    data-category="design"
+                    data-rotation="12"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Design card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">01</span>
+                                <span class="card-tag design-tag">Design</span>
+                            </div>
+                            <h3 class="card-title">Responsive Layouts</h3>
+                            <p class="card-description">Master the art of creating flexible, adaptive designs using CSS Grid and Flexbox for any screen size.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="CSS Grid">🎯</span>
+                                <span class="icon-item" title="Flexbox">📐</span>
+                                <span class="icon-item" title="Responsive">📱</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+
+                <!-- Card 2: Typography -->
+                <article 
+                    class="card" 
+                    data-card-id="02"
+                    data-category="typography"
+                    data-rotation="-8"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Typography card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">02</span>
+                                <span class="card-tag typography-tag">Typography</span>
+                            </div>
+                            <h3 class="card-title">Font Mastery</h3>
+                            <p class="card-description">Explore CSS font properties, variable fonts, and sophisticated text rendering techniques for stunning visual hierarchy.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="Font Weight">📝</span>
+                                <span class="icon-item" title="Kerning">✨</span>
+                                <span class="icon-item" title="Line Height">📏</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Animations -->
+                <article 
+                    class="card" 
+                    data-card-id="03"
+                    data-category="animation"
+                    data-rotation="6"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Animation card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">03</span>
+                                <span class="card-tag animation-tag">Animation</span>
+                            </div>
+                            <h3 class="card-title">Motion Design</h3>
+                            <p class="card-description">Create smooth, performant animations using keyframes, transitions, and advanced timing functions for engaging UX.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="Keyframes">⚡</span>
+                                <span class="icon-item" title="Timing">⏱️</span>
+                                <span class="icon-item" title="Transforms">🔄</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+
+                <!-- Card 4: Colors -->
+                <article 
+                    class="card" 
+                    data-card-id="04"
+                    data-category="color"
+                    data-rotation="-10"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Color card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">04</span>
+                                <span class="card-tag color-tag">Colors</span>
+                            </div>
+                            <h3 class="card-title">Color Theory</h3>
+                            <p class="card-description">Understand gradients, blend modes, filters, and color spaces to create vibrant, harmonious color schemes.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="Gradients">🎨</span>
+                                <span class="icon-item" title="Filters">🔍</span>
+                                <span class="icon-item" title="Blend Mode">🌈</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+
+                <!-- Card 5: Performance -->
+                <article 
+                    class="card" 
+                    data-card-id="05"
+                    data-category="performance"
+                    data-rotation="9"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Performance card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">05</span>
+                                <span class="card-tag performance-tag">Performance</span>
+                            </div>
+                            <h3 class="card-title">CSS Optimization</h3>
+                            <p class="card-description">Learn about rendering optimization, GPU acceleration, and best practices for lightning-fast web experiences.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="GPU">⚙️</span>
+                                <span class="icon-item" title="Speed">🚀</span>
+                                <span class="icon-item" title="Optimization">💡</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+
+                <!-- Card 6: Advanced -->
+                <article 
+                    class="card" 
+                    data-card-id="06"
+                    data-category="advanced"
+                    data-rotation="-11"
+                    tabindex="0"
+                    role="article"
+                    aria-label="Advanced card with 3D effect">
+                    
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-header">
+                                <span class="card-number">06</span>
+                                <span class="card-tag advanced-tag">Advanced</span>
+                            </div>
+                            <h3 class="card-title">Modern Techniques</h3>
+                            <p class="card-description">Discover container queries, CSS-in-JS patterns, custom properties, and cutting-edge CSS specifications.</p>
+                            <div class="card-icons">
+                                <span class="icon-item" title="Variables">🔧</span>
+                                <span class="icon-item" title="Modern">🚀</span>
+                                <span class="icon-item" title="Future">🔮</span>
+                            </div>
+                        </div>
+                        <div class="card-shadow"></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section" aria-labelledby="about-title">
+            <div class="about-container">
+                <h2 id="about-title" class="section-title">About This Project</h2>
+                
+                <div class="about-grid">
+                    <article class="about-card">
+                        <h3 class="about-heading">HTML Concepts</h3>
+                        <ul class="concept-list">
+                            <li>
+                                <strong>Semantic HTML5:</strong> Using &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt; for meaningful structure
+                            </li>
+                            <li>
+                                <strong>Data Attributes:</strong> Custom data-* attributes for storing card metadata and JavaScript interaction
+                            </li>
+                            <li>
+                                <strong>ARIA & Accessibility:</strong> Proper roles, labels, and semantic meaning for screen readers
+                            </li>
+                            <li>
+                                <strong>Form Structure:</strong> Organized nested elements with proper nesting and hierarchy
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 class="about-heading">CSS Concepts</h3>
+                        <ul class="concept-list">
+                            <li>
+                                <strong>CSS Variables:</strong> Custom properties (--color-primary) for maintainable, scalable styling
+                            </li>
+                            <li>
+                                <strong>3D Transforms:</strong> Perspective, rotateX(), rotateY(), translateZ() for depth
+                            </li>
+                            <li>
+                                <strong>Advanced Selectors:</strong> :nth-child(), :is(), :has() for targeting elements
+                            </li>
+                            <li>
+                                <strong>Gradient Meshes:</strong> Radial gradients with multiple color stops for dynamic backgrounds
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 class="about-heading">Animation & Interaction</h3>
+                        <ul class="concept-list">
+                            <li>
+                                <strong>Keyframe Animations:</strong> @keyframes with cubic-bezier timing for smooth motion
+                            </li>
+                            <li>
+                                <strong>Transitions:</strong> Smooth property changes with custom duration and easing
+                            </li>
+                            <li>
+                                <strong>Transform Origin:</strong> Controlling rotation and scale pivot points
+                            </li>
+                            <li>
+                                <strong>Hover States:</strong> Interactive feedback through :hover and :focus pseudo-classes
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card">
+                        <h3 class="about-heading">Layout & Positioning</h3>
+                        <ul class="concept-list">
+                            <li>
+                                <strong>CSS Grid:</strong> Multi-dimensional layouts with grid-template-columns and gaps
+                            </li>
+                            <li>
+                                <strong>Flexbox:</strong> Flexible container alignment and distribution
+                            </li>
+                            <li>
+                                <strong>Positioning:</strong> Absolute, relative positioning for layered effects
+                            </li>
+                            <li>
+                                <strong>Responsive Design:</strong> Media queries for mobile-first, adaptive layouts
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section-title">Get In Touch</h2>
+            
+            <form class="contact-form" action="#" method="POST" aria-labelledby="contact-title">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required 
+                            placeholder="Your full name"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required 
+                            placeholder="your@email.com"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="6" 
+                            required 
+                            placeholder="Share your thoughts..."
+                            aria-required="true"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; <span class="year"></span> Design Showcase. All rights reserved.</p>
+            <p class="footer-description">A deep exploration of HTML and CSS concepts through interactive design.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
